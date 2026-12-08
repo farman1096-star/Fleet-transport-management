@@ -1,0 +1,28 @@
+FLEET & TRANSPORT MANAGEMENT SYSTEM - PROFESSIONAL V6
+
+WINDOWS QUICK START
+1. Extract this ZIP to a normal folder, e.g. C:\FleetManagement
+2. Install Python 3.8 (64-bit) or newer. During setup tick "Add Python to PATH".
+   Note: On original Windows 8, Python 3.8 is the safer choice. Windows 8.1 can use newer supported Python versions.
+3. Double-click install_windows.bat (internet is required once to install Python packages).
+4. When setup finishes, double-click start_windows.bat.
+5. Open http://127.0.0.1:5000 in Chrome or Edge.
+
+FIRST LOGIN
+Username: farman
+Temporary password: Farman@123
+The system requires you to change the password immediately. Change it before entering any company data.
+
+DATA
+The app stores local records in fleet.db. Keep regular backups using the Backup link in the administrator menu.
+Do not delete fleet.db. To move the system to another PC, stop the app and copy fleet.db with a backup.
+
+IMPORTANT
+This is a local single-computer setup by default. Keep the command window open while using the app.
+The first package installation requires internet. After dependencies are installed, the Flask app and SQLite database run locally.
+Use sample records first. Do not enter sensitive company data until your IT/security team has reviewed the setup.
+
+OFFLINE USE
+install_windows.bat now also downloads the design, chart, map and QR libraries into static/vendor (needs internet once).
+If that step failed, double-click download_offline_assets.bat while online. After that the software runs fully offline on this PC.
+Still needs internet: map background tiles, finding stop locations, road routes, SMS/email, and QR/complaint access from other people's phones.

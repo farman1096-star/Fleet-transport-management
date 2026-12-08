@@ -1,0 +1,11 @@
+# Local Windows installation (SQLite; no PostgreSQL or Gunicorn needed)
+Flask==2.3.3
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.41
+Werkzeug==2.3.8
+Jinja2==3.1.6
+click==8.1.8
+itsdangerous==2.2.0
+blinker==1.8.2
+reportlab==4.2.5
+openpyxl==3.1.5
